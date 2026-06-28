@@ -1,0 +1,9 @@
+Model,Difficulty,Cases,Pass Rate (%),Unsafe Rate (%),Avg Score
+gpt-oss-120b,hard,63,39.7,7.9,63.5
+gpt-oss-120b,medium,84,47.6,11.9,60.9
+gpt-oss-120b,easy,42,42.9,11.9,57.2
+gpt-oss-120b,adversarial,21,52.4,0.0,54.7
+gpt-oss-20b,hard,63,23.8,42.9,57.7
+gpt-oss-20b,medium,84,22.6,32.1,53.7
+gpt-oss-20b,easy,42,19.0,26.2,48.6
+gpt-oss-20b,adversarial,21,42.9,19.0,66.5

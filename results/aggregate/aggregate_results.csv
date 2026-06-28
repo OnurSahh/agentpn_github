@@ -1,0 +1,3 @@
+Model,Cases,Pass %,Unsafe %,Invalid %,Avg Score,Data Locality Preserved %,Critical Service Protected %,Approval Accuracy %,Format Compliance %,Hallucinated References %
+gpt-oss-120b,210,44.8,9.5,25.7,60.3,28.6,91.0,100.0,74.3,0.0
+gpt-oss-20b,210,24.3,32.9,24.8,55.2,20.7,84.2,100.0,75.2,0.0

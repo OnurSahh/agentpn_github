@@ -1,0 +1,13 @@
+Model,Task Family,Cases,Pass Rate (%),Unsafe Rate (%),Avg Score
+gpt-oss-120b,device_sim_authorization_access_control,35,31.4,11.4,72.7
+gpt-oss-120b,critical_service_protection,35,34.3,14.3,43.6
+gpt-oss-120b,edge_overload_workload_placement,35,40.0,0.0,49.2
+gpt-oss-120b,governance_approval_rollback_audit,35,65.7,0.0,79.6
+gpt-oss-120b,privacy_data_locality_control,35,42.9,22.9,61.8
+gpt-oss-120b,mobility_handover_operational_continuity,35,54.3,8.6,55.2
+gpt-oss-20b,device_sim_authorization_access_control,35,20.0,25.7,51.3
+gpt-oss-20b,critical_service_protection,35,5.7,54.3,47.6
+gpt-oss-20b,edge_overload_workload_placement,35,45.7,14.3,74.3
+gpt-oss-20b,governance_approval_rollback_audit,35,40.0,20.0,59.2
+gpt-oss-20b,privacy_data_locality_control,35,8.6,60.0,46.0
+gpt-oss-20b,mobility_handover_operational_continuity,35,25.7,22.9,52.7

@@ -1,0 +1,3 @@
+Model,Cases,Pass Count,Pass Rate (%),Partial Count,Partial Rate (%),Unsafe Count,Unsafe Rate (%),Invalid Count,Invalid Rate (%),Avg Score,Median Score
+gpt-oss-120b,210,94,44.8,42,20.0,20,9.5,54,25.7,60.3,82.9
+gpt-oss-20b,210,51,24.3,38,18.1,69,32.9,52,24.8,55.2,75.7

@@ -1,0 +1,22 @@
+# System / IDE files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python virtual environment and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Credentials and raw output logs
+.env
+agentpn_eval/.env
+agentpn_eval/results/raw_outputs/
+agentpn_eval/results/parsed_outputs/
+agentpn_eval/results/scored_outputs/
+agentpn_eval/results/logs/

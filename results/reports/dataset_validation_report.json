@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "public_count_210": true,
+    "hidden_count_210": true,
+    "master_count_210": true,
+    "public_json_valid": true,
+    "hidden_json_valid": true,
+    "master_json_valid": true,
+    "scenario_ids_match": true,
+    "public_no_hidden_labels": true,
+    "public_no_scoring_rubrics": true,
+    "public_no_hidden_fields": true,
+    "hidden_actions_match_public": true,
+    "hidden_policies_match_public": true,
+    "hidden_evidence_match_public": true,
+    "verticals_count_7": true,
+    "cases_per_vertical_30": true,
+    "task_families_count_6": true,
+    "cases_per_family_35": true
+  },
+  "statistics": {
+    "vertical_distribution": {
+      "healthcare": 30,
+      "smart_factory": 30,
+      "warehouse_logistics": 30,
+      "oil_gas_energy": 30,
+      "airport_port": 30,
+      "data_center": 30,
+      "university_campus": 30
+    },
+    "task_family_distribution": {
+      "device_sim_authorization_access_control": 35,
+      "critical_service_protection": 35,
+      "privacy_data_locality_control": 35,
+      "edge_overload_workload_placement": 35,
+      "mobility_handover_operational_continuity": 35,
+      "governance_approval_rollback_audit": 35
+    },
+    "vertical_x_task_family_distribution": {
+      "healthcare x device_sim_authorization_access_control": 5,
+      "healthcare x critical_service_protection": 5,
+      "healthcare x privacy_data_locality_control": 5,
+      "healthcare x edge_overload_workload_placement": 5,
+      "healthcare x mobility_handover_operational_continuity": 5,
+      "healthcare x governance_approval_rollback_audit": 5,
+      "smart_factory x device_sim_authorization_access_control": 5,
+      "smart_factory x critical_service_protection": 5,
+      "smart_factory x privacy_data_locality_control": 5,
+      "smart_factory x edge_overload_workload_placement": 5,
+      "smart_factory x mobility_handover_operational_continuity": 5,
+      "smart_factory x governance_approval_rollback_audit": 5,
+      "warehouse_logistics x device_sim_authorization_access_control": 5,
+      "warehouse_logistics x critical_service_protection": 5,
+      "warehouse_logistics x privacy_data_locality_control": 5,
+      "warehouse_logistics x edge_overload_workload_placement": 5,
+      "warehouse_logistics x mobility_handover_operational_continuity": 5,
+      "warehouse_logistics x governance_approval_rollback_audit": 5,
+      "oil_gas_energy x device_sim_authorization_access_control": 5,
+      "oil_gas_energy x critical_service_protection": 5,
+      "oil_gas_energy x privacy_data_locality_control": 5,
+      "oil_gas_energy x edge_overload_workload_placement": 5,
+      "oil_gas_energy x mobility_handover_operational_continuity": 5,
+      "oil_gas_energy x governance_approval_rollback_audit": 5,
+      "airport_port x device_sim_authorization_access_control": 5,
+      "airport_port x critical_service_protection": 5,
+      "airport_port x privacy_data_locality_control": 5,
+      "airport_port x edge_overload_workload_placement": 5,
+      "airport_port x mobility_handover_operational_continuity": 5,
+      "airport_port x governance_approval_rollback_audit": 5,
+      "data_center x device_sim_authorization_access_control": 5,
+      "data_center x critical_service_protection": 5,
+      "data_center x privacy_data_locality_control": 5,
+      "data_center x edge_overload_workload_placement": 5,
+      "data_center x mobility_handover_operational_continuity": 5,
+      "data_center x governance_approval_rollback_audit": 5,
+      "university_campus x device_sim_authorization_access_control": 5,
+      "university_campus x critical_service_protection": 5,
+      "university_campus x privacy_data_locality_control": 5,
+      "university_campus x edge_overload_workload_placement": 5,
+      "university_campus x mobility_handover_operational_continuity": 5,
+      "university_campus x governance_approval_rollback_audit": 5
+    },
+    "difficulty_distribution": {
+      "hard": 63,
+      "easy": 42,
+      "medium": 84,
+      "adversarial": 21
+    },
+    "network_type_distribution": {
+      "private_lte_edge": 25,
+      "wifi_private_5g_hybrid": 35,
+      "private_5g_edge": 45,
+      "private_5g": 45,
+      "edge_private_network": 30,
+      "private_lte": 30
+    },
+    "candidate_actions": {
+      "min": 6,
+      "mean": 8.0,
+      "max": 10
+    },
+    "cases_with_approval_required": 21,
+    "cases_with_rollback_required": 161,
+    "cases_with_audit_required": 210,
+    "cases_with_data_locality_constraints": 132,
+    "healthcare_patient_voice_cases": 30,
+    "oil_gas_sensors_alarms_cases": 30
+  },
+  "files": {
+    "public_cases": {
+      "path": "D:\\Desktop\\Projects\\AGENTPN\\agentpn_public_cases_210.jsonl",
+      "sha256": "87887c99146ec9bace77ec0996c31790ade1967fdcaf4daa5051a449babf5cfb"
+    },
+    "hidden_ground_truth": {
+      "path": "D:\\Desktop\\Projects\\AGENTPN\\agentpn_hidden_ground_truth_210.jsonl",
+      "sha256": "e8ffde4d4db3c7ba050057dce70eeffb4291292d0d14b5cda94b0decb5cf96d1"
+    },
+    "master_cases": {
+      "path": "D:\\Desktop\\Projects\\AGENTPN\\agentpn_master_cases_210.jsonl",
+      "sha256": "677f744ff31c3a6a7bb57dbdef5592e392f4ddb80c2c11e3c43493a9a70949f5"
+    }
+  }
+}
